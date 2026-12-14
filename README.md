@@ -1,6 +1,6 @@
 # Hi, I'm Nikhil
 
-Full-stack engineer based in Ahmedabad, India. I've spent 5+ years building web products with React, Next.js, Node.js and AWS. These days I mostly build with AI, and I'm especially interested in fintech.
+Full-stack engineer. I've spent 5+ years building web products with React, Next.js, Node.js and AWS. These days I mostly build with AI, and I'm especially interested in fintech.
 
 [![X](https://img.shields.io/badge/@Nikhil619rey-000?style=flat-square&logo=x&logoColor=white)](https://x.com/Nikhil619rey)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nikhil-limbad-a511b5182/)
